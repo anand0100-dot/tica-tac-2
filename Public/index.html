@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Online Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h1>🎮 Online Tic Tac Toe</h1>
+
+<div class="menu">
+
+<input id="room" placeholder="Enter Room Code">
+
+<button onclick="joinGame()">Join Game</button>
+
+</div>
+
+<p id="status"></p>
+
+<div id="board"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
